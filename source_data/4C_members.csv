@@ -1,0 +1,70 @@
+group,gene,seq_id
+Neutrophil & macrophage activation,LCN2,seq.2836.68
+Neutrophil & macrophage activation,CD177,seq.13116.25
+Neutrophil & macrophage activation,IL1R2,seq.14133.93
+Neutrophil & macrophage activation,DEFA1; DEFA1B,seq.9250.87
+Neutrophil & macrophage activation,DEFA3,seq.20539.4
+Neutrophil & macrophage activation,LYZ,seq.4920.10
+Neutrophil & macrophage activation,MNDA,seq.20076.7
+Neutrophil & macrophage activation,CD163,seq.5028.59
+Neutrophil & macrophage activation,MRC1,seq.2637.77
+Neutrophil & macrophage activation,VSIG4,seq.17678.28
+Neutrophil & macrophage activation,HAVCR2,seq.5134.52
+Neutrophil & macrophage activation,CD300LG,seq.20585.5
+Neutrophil & macrophage activation,TNFRSF1B,seq.8368.102
+Neutrophil & macrophage activation,IL1RN,seq.5353.89
+Neutrophil & macrophage activation,CCL23,seq.2913.1
+Gut epithelial & enteroendocrine,REG1A,seq.13095.51
+Gut epithelial & enteroendocrine,REG1B,seq.16770.3
+Gut epithelial & enteroendocrine,REG3A,seq.15304.1
+Gut epithelial & enteroendocrine,REG3G,seq.15476.6
+Gut epithelial & enteroendocrine,TFF3,seq.4721.54
+Gut epithelial & enteroendocrine,SPINK1,seq.8243.55
+Gut epithelial & enteroendocrine,S100A12,seq.5852.6
+Gut epithelial & enteroendocrine,CHI3L1,seq.11104.13
+Gut epithelial & enteroendocrine,PYY,seq.3727.35
+Gut epithelial & enteroendocrine,GCG,seq.4891.50
+Gut epithelial & enteroendocrine,PRSS2,seq.5034.79
+Catabolic & neuroendocrine stress,GDF15,seq.4374.45
+Catabolic & neuroendocrine stress,AZGP1,seq.9312.8
+Catabolic & neuroendocrine stress,FSTL3,seq.3438.10
+Catabolic & neuroendocrine stress,ANGPTL4,seq.3796.79
+Catabolic & neuroendocrine stress,STC1,seq.4930.21
+Catabolic & neuroendocrine stress,DBI,seq.16919.1
+Catabolic & neuroendocrine stress,CHGB,seq.8235.48
+Catabolic & neuroendocrine stress,IGFBP2,seq.22985.160
+Catabolic & neuroendocrine stress,CPD,seq.7917.17
+GH-IGF-1 axis,IGF1,seq.2952.75
+GH-IGF-1 axis,IGFALS,seq.6605.17
+GH-IGF-1 axis,IGFBP3,seq.2571.12
+Growth-plate cartilage,COL2A1,seq.18875.125
+Growth-plate cartilage,COL10A1,seq.15653.9
+Growth-plate cartilage,CHAD,seq.13460.4
+Growth-plate cartilage,CILP2,seq.8841.65
+Hepatic synthetic proteins,PLG,seq.3710.49
+Hepatic synthetic proteins,SERPINC1,seq.3344.60
+Hepatic synthetic proteins,SERPIND1,seq.3316.58
+Hepatic synthetic proteins,APOA1,seq.2750.3
+Hepatic synthetic proteins,HRG,seq.4996.66
+Hepatic synthetic proteins,FETUB,seq.3367.8
+Hepatic synthetic proteins,C6,seq.4127.75
+Hepatic synthetic proteins,CFHR5,seq.3666.17
+Reference: classic acute phase,CRP,seq.4337.49
+Reference: classic acute phase,SAA1,seq.15515.2
+Reference: classic acute phase,HP,seq.7905.30
+Reference: classic acute phase,LBP,seq.3074.6
+Reference: classic acute phase,SERPINA1,seq.3580.25
+Reference: nutrition proteins,ALB,seq.18380.78
+Reference: nutrition proteins,TF,seq.4162.54
+Reference: nutrition proteins,RBP4,seq.7831.39
+Reference: pancreatic acinar enzymes,PNLIP,seq.15613.16
+Reference: pancreatic acinar enzymes,AMY2A,seq.18917.53
+Reference: pancreatic acinar enzymes,CTRC,seq.5626.20
+Reference: pancreatic acinar enzymes,CTRB2,seq.5648.28
+Reference: pancreatic acinar enzymes,CTRB1,seq.5671.1
+Reference: pancreatic acinar enzymes,CELA1,seq.6107.3
+Reference: pancreatic acinar enzymes,CELA3B,seq.6357.83
+Reference: pancreatic acinar enzymes,PNLIPRP2,seq.6957.14
+Reference: pancreatic acinar enzymes,CELA2A,seq.7140.1
+Reference: pancreatic acinar enzymes,CTRL,seq.9229.9
+Reference: pancreatic acinar enzymes,CEL,seq.9796.4

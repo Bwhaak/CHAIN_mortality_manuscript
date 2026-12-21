@@ -1,0 +1,221 @@
+taxon,target,gene,seq_id,r,q,top_ten_for
+Ligilactobacillus salivarius,IL-1 sRII,IL1R2,seq.14133.93,0.21785,1.529e-07,Ligilactobacillus salivarius
+Limosilactobacillus fermentum,IL-1 sRII,IL1R2,seq.14133.93,0.082,0.2283,Ligilactobacillus salivarius
+Campylobacter_D jejuni,IL-1 sRII,IL1R2,seq.14133.93,0.05034,0.562,Ligilactobacillus salivarius
+Lactobacillus paragasseri,IL-1 sRII,IL1R2,seq.14133.93,0.02732,0.8074,Ligilactobacillus salivarius
+Klebsiella pneumoniae,IL-1 sRII,IL1R2,seq.14133.93,0.27312,1.855e-12,Ligilactobacillus salivarius
+Faecalibacterium longum,IL-1 sRII,IL1R2,seq.14133.93,-0.05515,0.5071,Ligilactobacillus salivarius
+Bifidobacterium longum,IL-1 sRII,IL1R2,seq.14133.93,-0.13866,0.006862,Ligilactobacillus salivarius
+Bifidobacterium infantis,IL-1 sRII,IL1R2,seq.14133.93,-0.1728,0.0001679,Ligilactobacillus salivarius
+Prevotella copri,IL-1 sRII,IL1R2,seq.14133.93,-0.04389,0.634,Ligilactobacillus salivarius
+Ligilactobacillus ruminis,IL-1 sRII,IL1R2,seq.14133.93,-0.0626,0.4236,Ligilactobacillus salivarius
+Ligilactobacillus salivarius,Lipocalin 2,LCN2,seq.2836.68,0.21291,3.734e-07,Ligilactobacillus salivarius; Campylobacter_D jejuni
+Limosilactobacillus fermentum,Lipocalin 2,LCN2,seq.2836.68,0.12698,0.0179,Ligilactobacillus salivarius; Campylobacter_D jejuni
+Campylobacter_D jejuni,Lipocalin 2,LCN2,seq.2836.68,0.15162,0.002001,Ligilactobacillus salivarius; Campylobacter_D jejuni
+Lactobacillus paragasseri,Lipocalin 2,LCN2,seq.2836.68,0.04277,0.6464,Ligilactobacillus salivarius; Campylobacter_D jejuni
+Klebsiella pneumoniae,Lipocalin 2,LCN2,seq.2836.68,0.20733,9.53e-07,Ligilactobacillus salivarius; Campylobacter_D jejuni
+Faecalibacterium longum,Lipocalin 2,LCN2,seq.2836.68,-0.10774,0.06464,Ligilactobacillus salivarius; Campylobacter_D jejuni
+Bifidobacterium longum,Lipocalin 2,LCN2,seq.2836.68,-0.10578,0.07274,Ligilactobacillus salivarius; Campylobacter_D jejuni
+Bifidobacterium infantis,Lipocalin 2,LCN2,seq.2836.68,-0.11568,0.039,Ligilactobacillus salivarius; Campylobacter_D jejuni
+Prevotella copri,Lipocalin 2,LCN2,seq.2836.68,-0.07291,0.3136,Ligilactobacillus salivarius; Campylobacter_D jejuni
+Ligilactobacillus ruminis,Lipocalin 2,LCN2,seq.2836.68,0.0031,0.985,Ligilactobacillus salivarius; Campylobacter_D jejuni
+Ligilactobacillus salivarius,PSP,REG1A,seq.13095.51,0.20196,2.42e-06,Ligilactobacillus salivarius; Campylobacter_D jejuni
+Limosilactobacillus fermentum,PSP,REG1A,seq.13095.51,0.12982,0.01429,Ligilactobacillus salivarius; Campylobacter_D jejuni
+Campylobacter_D jejuni,PSP,REG1A,seq.13095.51,0.13369,0.01062,Ligilactobacillus salivarius; Campylobacter_D jejuni
+Lactobacillus paragasseri,PSP,REG1A,seq.13095.51,0.08749,0.183,Ligilactobacillus salivarius; Campylobacter_D jejuni
+Klebsiella pneumoniae,PSP,REG1A,seq.13095.51,0.08775,0.1812,Ligilactobacillus salivarius; Campylobacter_D jejuni
+Faecalibacterium longum,PSP,REG1A,seq.13095.51,-0.08951,0.1675,Ligilactobacillus salivarius; Campylobacter_D jejuni
+Bifidobacterium longum,PSP,REG1A,seq.13095.51,-0.16746,0.0003402,Ligilactobacillus salivarius; Campylobacter_D jejuni
+Bifidobacterium infantis,PSP,REG1A,seq.13095.51,-0.13904,0.006631,Ligilactobacillus salivarius; Campylobacter_D jejuni
+Prevotella copri,PSP,REG1A,seq.13095.51,-0.04868,0.5804,Ligilactobacillus salivarius; Campylobacter_D jejuni
+Ligilactobacillus ruminis,PSP,REG1A,seq.13095.51,0.08539,0.1995,Ligilactobacillus salivarius; Campylobacter_D jejuni
+Ligilactobacillus salivarius,AZGP1,AZGP1,seq.9312.8,0.20009,3.156e-06,Ligilactobacillus salivarius; Limosilactobacillus fermentum
+Limosilactobacillus fermentum,AZGP1,AZGP1,seq.9312.8,0.14648,0.003337,Ligilactobacillus salivarius; Limosilactobacillus fermentum
+Campylobacter_D jejuni,AZGP1,AZGP1,seq.9312.8,0.06333,0.416,Ligilactobacillus salivarius; Limosilactobacillus fermentum
+Lactobacillus paragasseri,AZGP1,AZGP1,seq.9312.8,0.01818,0.8851,Ligilactobacillus salivarius; Limosilactobacillus fermentum
+Klebsiella pneumoniae,AZGP1,AZGP1,seq.9312.8,0.28099,3.853e-13,Ligilactobacillus salivarius; Limosilactobacillus fermentum
+Faecalibacterium longum,AZGP1,AZGP1,seq.9312.8,-0.03312,0.75,Ligilactobacillus salivarius; Limosilactobacillus fermentum
+Bifidobacterium longum,AZGP1,AZGP1,seq.9312.8,-0.12243,0.02476,Ligilactobacillus salivarius; Limosilactobacillus fermentum
+Bifidobacterium infantis,AZGP1,AZGP1,seq.9312.8,-0.16524,0.0004462,Ligilactobacillus salivarius; Limosilactobacillus fermentum
+Prevotella copri,AZGP1,AZGP1,seq.9312.8,-0.02421,0.8358,Ligilactobacillus salivarius; Limosilactobacillus fermentum
+Ligilactobacillus ruminis,AZGP1,AZGP1,seq.9312.8,-0.0254,0.8254,Ligilactobacillus salivarius; Limosilactobacillus fermentum
+Ligilactobacillus salivarius,PAP1,REG3A,seq.15304.1,0.19796,4.438e-06,Ligilactobacillus salivarius; Campylobacter_D jejuni
+Limosilactobacillus fermentum,PAP1,REG3A,seq.15304.1,0.12409,0.02213,Ligilactobacillus salivarius; Campylobacter_D jejuni
+Campylobacter_D jejuni,PAP1,REG3A,seq.15304.1,0.14981,0.0024,Ligilactobacillus salivarius; Campylobacter_D jejuni
+Lactobacillus paragasseri,PAP1,REG3A,seq.15304.1,0.08271,0.2221,Ligilactobacillus salivarius; Campylobacter_D jejuni
+Klebsiella pneumoniae,PAP1,REG3A,seq.15304.1,0.10229,0.08833,Ligilactobacillus salivarius; Campylobacter_D jejuni
+Faecalibacterium longum,PAP1,REG3A,seq.15304.1,-0.05545,0.5036,Ligilactobacillus salivarius; Campylobacter_D jejuni
+Bifidobacterium longum,PAP1,REG3A,seq.15304.1,-0.13319,0.01102,Ligilactobacillus salivarius; Campylobacter_D jejuni
+Bifidobacterium infantis,PAP1,REG3A,seq.15304.1,-0.13239,0.01174,Ligilactobacillus salivarius; Campylobacter_D jejuni
+Prevotella copri,PAP1,REG3A,seq.15304.1,-0.01011,0.9435,Ligilactobacillus salivarius; Campylobacter_D jejuni
+Ligilactobacillus ruminis,PAP1,REG3A,seq.15304.1,0.10464,0.07764,Ligilactobacillus salivarius; Campylobacter_D jejuni
+Ligilactobacillus salivarius,CD177,CD177,seq.13116.25,0.19786,4.489e-06,Ligilactobacillus salivarius
+Limosilactobacillus fermentum,CD177,CD177,seq.13116.25,0.06957,0.3485,Ligilactobacillus salivarius
+Campylobacter_D jejuni,CD177,CD177,seq.13116.25,0.08717,0.1852,Ligilactobacillus salivarius
+Lactobacillus paragasseri,CD177,CD177,seq.13116.25,0.03718,0.708,Ligilactobacillus salivarius
+Klebsiella pneumoniae,CD177,CD177,seq.13116.25,0.19797,4.438e-06,Ligilactobacillus salivarius
+Faecalibacterium longum,CD177,CD177,seq.13116.25,-0.03569,0.7239,Ligilactobacillus salivarius
+Bifidobacterium longum,CD177,CD177,seq.13116.25,-0.09075,0.1575,Ligilactobacillus salivarius
+Bifidobacterium infantis,CD177,CD177,seq.13116.25,-0.09639,0.12,Ligilactobacillus salivarius
+Prevotella copri,CD177,CD177,seq.13116.25,-0.05173,0.5462,Ligilactobacillus salivarius
+Ligilactobacillus ruminis,CD177,CD177,seq.13116.25,-0.04843,0.5833,Ligilactobacillus salivarius
+Ligilactobacillus salivarius,Renin,REN,seq.3396.54,0.19712,4.955e-06,Ligilactobacillus salivarius
+Limosilactobacillus fermentum,Renin,REN,seq.3396.54,0.10399,0.08038,Ligilactobacillus salivarius
+Campylobacter_D jejuni,Renin,REN,seq.3396.54,0.08816,0.178,Ligilactobacillus salivarius
+Lactobacillus paragasseri,Renin,REN,seq.3396.54,0.1438,0.004316,Ligilactobacillus salivarius
+Klebsiella pneumoniae,Renin,REN,seq.3396.54,0.08917,0.17,Ligilactobacillus salivarius
+Faecalibacterium longum,Renin,REN,seq.3396.54,-0.0414,0.6621,Ligilactobacillus salivarius
+Bifidobacterium longum,Renin,REN,seq.3396.54,-0.07141,0.329,Ligilactobacillus salivarius
+Bifidobacterium infantis,Renin,REN,seq.3396.54,-0.05113,0.553,Ligilactobacillus salivarius
+Prevotella copri,Renin,REN,seq.3396.54,-0.00727,0.9611,Ligilactobacillus salivarius
+Ligilactobacillus ruminis,Renin,REN,seq.3396.54,0.02795,0.8015,Ligilactobacillus salivarius
+Ligilactobacillus salivarius,Trypsin 2,PRSS2,seq.5034.79,0.19673,5.189e-06,Ligilactobacillus salivarius; Limosilactobacillus fermentum
+Limosilactobacillus fermentum,Trypsin 2,PRSS2,seq.5034.79,0.14873,0.002694,Ligilactobacillus salivarius; Limosilactobacillus fermentum
+Campylobacter_D jejuni,Trypsin 2,PRSS2,seq.5034.79,0.12794,0.01655,Ligilactobacillus salivarius; Limosilactobacillus fermentum
+Lactobacillus paragasseri,Trypsin 2,PRSS2,seq.5034.79,0.09868,0.1068,Ligilactobacillus salivarius; Limosilactobacillus fermentum
+Klebsiella pneumoniae,Trypsin 2,PRSS2,seq.5034.79,0.14355,0.004411,Ligilactobacillus salivarius; Limosilactobacillus fermentum
+Faecalibacterium longum,Trypsin 2,PRSS2,seq.5034.79,-0.1378,0.007457,Ligilactobacillus salivarius; Limosilactobacillus fermentum
+Bifidobacterium longum,Trypsin 2,PRSS2,seq.5034.79,-0.07634,0.2805,Ligilactobacillus salivarius; Limosilactobacillus fermentum
+Bifidobacterium infantis,Trypsin 2,PRSS2,seq.5034.79,-0.06873,0.3572,Ligilactobacillus salivarius; Limosilactobacillus fermentum
+Prevotella copri,Trypsin 2,PRSS2,seq.5034.79,-0.10143,0.09245,Ligilactobacillus salivarius; Limosilactobacillus fermentum
+Ligilactobacillus ruminis,Trypsin 2,PRSS2,seq.5034.79,0.03159,0.7658,Ligilactobacillus salivarius; Limosilactobacillus fermentum
+Ligilactobacillus salivarius,REG1B,REG1B,seq.16770.3,0.194,7.771e-06,Ligilactobacillus salivarius; Campylobacter_D jejuni
+Limosilactobacillus fermentum,REG1B,REG1B,seq.16770.3,0.12256,0.02457,Ligilactobacillus salivarius; Campylobacter_D jejuni
+Campylobacter_D jejuni,REG1B,REG1B,seq.16770.3,0.12883,0.01544,Ligilactobacillus salivarius; Campylobacter_D jejuni
+Lactobacillus paragasseri,REG1B,REG1B,seq.16770.3,0.0833,0.2169,Ligilactobacillus salivarius; Campylobacter_D jejuni
+Klebsiella pneumoniae,REG1B,REG1B,seq.16770.3,0.09041,0.1601,Ligilactobacillus salivarius; Campylobacter_D jejuni
+Faecalibacterium longum,REG1B,REG1B,seq.16770.3,-0.06284,0.4212,Ligilactobacillus salivarius; Campylobacter_D jejuni
+Bifidobacterium longum,REG1B,REG1B,seq.16770.3,-0.15943,0.0008765,Ligilactobacillus salivarius; Campylobacter_D jejuni
+Bifidobacterium infantis,REG1B,REG1B,seq.16770.3,-0.13221,0.01193,Ligilactobacillus salivarius; Campylobacter_D jejuni
+Prevotella copri,REG1B,REG1B,seq.16770.3,-0.02094,0.8631,Ligilactobacillus salivarius; Campylobacter_D jejuni
+Ligilactobacillus ruminis,REG1B,REG1B,seq.16770.3,0.10095,0.09486,Ligilactobacillus salivarius; Campylobacter_D jejuni
+Ligilactobacillus salivarius,Lysozyme,LYZ,seq.4920.10,0.19284,9.435e-06,Ligilactobacillus salivarius; Limosilactobacillus fermentum; Campylobacter_D jejuni
+Limosilactobacillus fermentum,Lysozyme,LYZ,seq.4920.10,0.15335,0.001709,Ligilactobacillus salivarius; Limosilactobacillus fermentum; Campylobacter_D jejuni
+Campylobacter_D jejuni,Lysozyme,LYZ,seq.4920.10,0.13366,0.01064,Ligilactobacillus salivarius; Limosilactobacillus fermentum; Campylobacter_D jejuni
+Lactobacillus paragasseri,Lysozyme,LYZ,seq.4920.10,0.118,0.0334,Ligilactobacillus salivarius; Limosilactobacillus fermentum; Campylobacter_D jejuni
+Klebsiella pneumoniae,Lysozyme,LYZ,seq.4920.10,0.1023,0.08833,Ligilactobacillus salivarius; Limosilactobacillus fermentum; Campylobacter_D jejuni
+Faecalibacterium longum,Lysozyme,LYZ,seq.4920.10,-0.15736,0.001113,Ligilactobacillus salivarius; Limosilactobacillus fermentum; Campylobacter_D jejuni
+Bifidobacterium longum,Lysozyme,LYZ,seq.4920.10,-0.10062,0.09662,Ligilactobacillus salivarius; Limosilactobacillus fermentum; Campylobacter_D jejuni
+Bifidobacterium infantis,Lysozyme,LYZ,seq.4920.10,-0.07477,0.2958,Ligilactobacillus salivarius; Limosilactobacillus fermentum; Campylobacter_D jejuni
+Prevotella copri,Lysozyme,LYZ,seq.4920.10,-0.07759,0.2685,Ligilactobacillus salivarius; Limosilactobacillus fermentum; Campylobacter_D jejuni
+Ligilactobacillus ruminis,Lysozyme,LYZ,seq.4920.10,0.00484,0.9752,Ligilactobacillus salivarius; Limosilactobacillus fermentum; Campylobacter_D jejuni
+Ligilactobacillus salivarius,PYY,PYY,seq.3727.35,0.18883,1.747e-05,Limosilactobacillus fermentum
+Limosilactobacillus fermentum,PYY,PYY,seq.3727.35,0.16273,0.0006058,Limosilactobacillus fermentum
+Campylobacter_D jejuni,PYY,PYY,seq.3727.35,0.09524,0.1269,Limosilactobacillus fermentum
+Lactobacillus paragasseri,PYY,PYY,seq.3727.35,0.1391,0.006601,Limosilactobacillus fermentum
+Klebsiella pneumoniae,PYY,PYY,seq.3727.35,0.14027,0.005962,Limosilactobacillus fermentum
+Faecalibacterium longum,PYY,PYY,seq.3727.35,-0.11428,0.04275,Limosilactobacillus fermentum
+Bifidobacterium longum,PYY,PYY,seq.3727.35,0.01969,0.873,Limosilactobacillus fermentum
+Bifidobacterium infantis,PYY,PYY,seq.3727.35,0.02844,0.7968,Limosilactobacillus fermentum
+Prevotella copri,PYY,PYY,seq.3727.35,-0.03615,0.7192,Limosilactobacillus fermentum
+Ligilactobacillus ruminis,PYY,PYY,seq.3727.35,0.08747,0.1832,Limosilactobacillus fermentum
+Ligilactobacillus salivarius,SEN15,TSEN15,seq.21182.8,0.14942,0.002498,Limosilactobacillus fermentum
+Limosilactobacillus fermentum,SEN15,TSEN15,seq.21182.8,0.15219,0.001927,Limosilactobacillus fermentum
+Campylobacter_D jejuni,SEN15,TSEN15,seq.21182.8,0.07234,0.3192,Limosilactobacillus fermentum
+Lactobacillus paragasseri,SEN15,TSEN15,seq.21182.8,0.13376,0.01056,Limosilactobacillus fermentum
+Klebsiella pneumoniae,SEN15,TSEN15,seq.21182.8,0.07678,0.276,Limosilactobacillus fermentum
+Faecalibacterium longum,SEN15,TSEN15,seq.21182.8,-0.08254,0.2237,Limosilactobacillus fermentum
+Bifidobacterium longum,SEN15,TSEN15,seq.21182.8,-0.09102,0.1556,Limosilactobacillus fermentum
+Bifidobacterium infantis,SEN15,TSEN15,seq.21182.8,-0.05234,0.5393,Limosilactobacillus fermentum
+Prevotella copri,SEN15,TSEN15,seq.21182.8,-0.10615,0.07121,Limosilactobacillus fermentum
+Ligilactobacillus ruminis,SEN15,TSEN15,seq.21182.8,-0.06815,0.3634,Limosilactobacillus fermentum
+Ligilactobacillus salivarius,Stanniocalcin-1,STC1,seq.4930.21,0.11509,0.04061,Limosilactobacillus fermentum
+Limosilactobacillus fermentum,Stanniocalcin-1,STC1,seq.4930.21,0.151,0.002124,Limosilactobacillus fermentum
+Campylobacter_D jejuni,Stanniocalcin-1,STC1,seq.4930.21,0.09864,0.1071,Limosilactobacillus fermentum
+Lactobacillus paragasseri,Stanniocalcin-1,STC1,seq.4930.21,0.1089,0.06021,Limosilactobacillus fermentum
+Klebsiella pneumoniae,Stanniocalcin-1,STC1,seq.4930.21,0.02119,0.8609,Limosilactobacillus fermentum
+Faecalibacterium longum,Stanniocalcin-1,STC1,seq.4930.21,-0.14923,0.002549,Limosilactobacillus fermentum
+Bifidobacterium longum,Stanniocalcin-1,STC1,seq.4930.21,-0.13122,0.01282,Limosilactobacillus fermentum
+Bifidobacterium infantis,Stanniocalcin-1,STC1,seq.4930.21,-0.08589,0.1957,Limosilactobacillus fermentum
+Prevotella copri,Stanniocalcin-1,STC1,seq.4930.21,-0.09666,0.1184,Limosilactobacillus fermentum
+Ligilactobacillus ruminis,Stanniocalcin-1,STC1,seq.4930.21,-0.01831,0.8839,Limosilactobacillus fermentum
+Ligilactobacillus salivarius,HNP-1,DEFA1; DEFA1B,seq.9250.87,0.1448,0.003943,Limosilactobacillus fermentum
+Limosilactobacillus fermentum,HNP-1,DEFA1; DEFA1B,seq.9250.87,0.14251,0.004835,Limosilactobacillus fermentum
+Campylobacter_D jejuni,HNP-1,DEFA1; DEFA1B,seq.9250.87,0.11461,0.04181,Limosilactobacillus fermentum
+Lactobacillus paragasseri,HNP-1,DEFA1; DEFA1B,seq.9250.87,0.12494,0.02088,Limosilactobacillus fermentum
+Klebsiella pneumoniae,HNP-1,DEFA1; DEFA1B,seq.9250.87,0.10155,0.09192,Limosilactobacillus fermentum
+Faecalibacterium longum,HNP-1,DEFA1; DEFA1B,seq.9250.87,-0.06296,0.42,Limosilactobacillus fermentum
+Bifidobacterium longum,HNP-1,DEFA1; DEFA1B,seq.9250.87,-0.1051,0.07569,Limosilactobacillus fermentum
+Bifidobacterium infantis,HNP-1,DEFA1; DEFA1B,seq.9250.87,-0.0872,0.1851,Limosilactobacillus fermentum
+Prevotella copri,HNP-1,DEFA1; DEFA1B,seq.9250.87,-0.06363,0.4125,Limosilactobacillus fermentum
+Ligilactobacillus ruminis,HNP-1,DEFA1; DEFA1B,seq.9250.87,-0.06627,0.3838,Limosilactobacillus fermentum
+Ligilactobacillus salivarius,Glucagon,GCG,seq.4891.50,0.1295,0.01463,Limosilactobacillus fermentum
+Limosilactobacillus fermentum,Glucagon,GCG,seq.4891.50,0.13856,0.006915,Limosilactobacillus fermentum
+Campylobacter_D jejuni,Glucagon,GCG,seq.4891.50,0.09668,0.1183,Limosilactobacillus fermentum
+Lactobacillus paragasseri,Glucagon,GCG,seq.4891.50,0.13442,0.009971,Limosilactobacillus fermentum
+Klebsiella pneumoniae,Glucagon,GCG,seq.4891.50,0.0796,0.2498,Limosilactobacillus fermentum
+Faecalibacterium longum,Glucagon,GCG,seq.4891.50,-0.10462,0.07768,Limosilactobacillus fermentum
+Bifidobacterium longum,Glucagon,GCG,seq.4891.50,0.00887,0.9516,Limosilactobacillus fermentum
+Bifidobacterium infantis,Glucagon,GCG,seq.4891.50,0.02829,0.7983,Limosilactobacillus fermentum
+Prevotella copri,Glucagon,GCG,seq.4891.50,-0.0314,0.7678,Limosilactobacillus fermentum
+Ligilactobacillus ruminis,Glucagon,GCG,seq.4891.50,0.08345,0.2156,Limosilactobacillus fermentum
+Ligilactobacillus salivarius,SCG1,CHGB,seq.8235.48,0.18029,6.178e-05,Limosilactobacillus fermentum
+Limosilactobacillus fermentum,SCG1,CHGB,seq.8235.48,0.13324,0.01097,Limosilactobacillus fermentum
+Campylobacter_D jejuni,SCG1,CHGB,seq.8235.48,0.08454,0.2068,Limosilactobacillus fermentum
+Lactobacillus paragasseri,SCG1,CHGB,seq.8235.48,0.04498,0.6214,Limosilactobacillus fermentum
+Klebsiella pneumoniae,SCG1,CHGB,seq.8235.48,0.2321,1.298e-08,Limosilactobacillus fermentum
+Faecalibacterium longum,SCG1,CHGB,seq.8235.48,-0.05459,0.5136,Limosilactobacillus fermentum
+Bifidobacterium longum,SCG1,CHGB,seq.8235.48,-0.12466,0.02134,Limosilactobacillus fermentum
+Bifidobacterium infantis,SCG1,CHGB,seq.8235.48,-0.16592,0.0004077,Limosilactobacillus fermentum
+Prevotella copri,SCG1,CHGB,seq.8235.48,-0.04033,0.6742,Limosilactobacillus fermentum
+Ligilactobacillus ruminis,SCG1,CHGB,seq.8235.48,0.03492,0.7322,Limosilactobacillus fermentum
+Ligilactobacillus salivarius,ACBP,DBI,seq.16919.1,0.13324,0.01097,Limosilactobacillus fermentum
+Limosilactobacillus fermentum,ACBP,DBI,seq.16919.1,0.13176,0.01231,Limosilactobacillus fermentum
+Campylobacter_D jejuni,ACBP,DBI,seq.16919.1,0.0932,0.1399,Limosilactobacillus fermentum
+Lactobacillus paragasseri,ACBP,DBI,seq.16919.1,0.06443,0.4039,Limosilactobacillus fermentum
+Klebsiella pneumoniae,ACBP,DBI,seq.16919.1,0.15144,0.002037,Limosilactobacillus fermentum
+Faecalibacterium longum,ACBP,DBI,seq.16919.1,-0.14968,0.002426,Limosilactobacillus fermentum
+Bifidobacterium longum,ACBP,DBI,seq.16919.1,-0.14351,0.004432,Limosilactobacillus fermentum
+Bifidobacterium infantis,ACBP,DBI,seq.16919.1,-0.14961,0.002445,Limosilactobacillus fermentum
+Prevotella copri,ACBP,DBI,seq.16919.1,-0.09633,0.1204,Limosilactobacillus fermentum
+Ligilactobacillus ruminis,ACBP,DBI,seq.16919.1,-0.02252,0.8498,Limosilactobacillus fermentum
+Ligilactobacillus salivarius,MNDA,MNDA,seq.20076.7,0.02216,0.8528,Campylobacter_D jejuni
+Limosilactobacillus fermentum,MNDA,MNDA,seq.20076.7,0.03158,0.7659,Campylobacter_D jejuni
+Campylobacter_D jejuni,MNDA,MNDA,seq.20076.7,0.15063,0.002203,Campylobacter_D jejuni
+Lactobacillus paragasseri,MNDA,MNDA,seq.20076.7,0.0405,0.672,Campylobacter_D jejuni
+Klebsiella pneumoniae,MNDA,MNDA,seq.20076.7,0.00763,0.9592,Campylobacter_D jejuni
+Faecalibacterium longum,MNDA,MNDA,seq.20076.7,-0.01185,0.9323,Campylobacter_D jejuni
+Bifidobacterium longum,MNDA,MNDA,seq.20076.7,0.0492,0.5747,Campylobacter_D jejuni
+Bifidobacterium infantis,MNDA,MNDA,seq.20076.7,0.06523,0.3947,Campylobacter_D jejuni
+Prevotella copri,MNDA,MNDA,seq.20076.7,0.01608,0.9019,Campylobacter_D jejuni
+Ligilactobacillus ruminis,MNDA,MNDA,seq.20076.7,0.04645,0.6052,Campylobacter_D jejuni
+Ligilactobacillus salivarius,TFF3,TFF3,seq.4721.54,0.18186,4.989e-05,Campylobacter_D jejuni
+Limosilactobacillus fermentum,TFF3,TFF3,seq.4721.54,0.11683,0.0361,Campylobacter_D jejuni
+Campylobacter_D jejuni,TFF3,TFF3,seq.4721.54,0.14366,0.004375,Campylobacter_D jejuni
+Lactobacillus paragasseri,TFF3,TFF3,seq.4721.54,0.09605,0.122,Campylobacter_D jejuni
+Klebsiella pneumoniae,TFF3,TFF3,seq.4721.54,0.15501,0.001434,Campylobacter_D jejuni
+Faecalibacterium longum,TFF3,TFF3,seq.4721.54,-0.08751,0.1829,Campylobacter_D jejuni
+Bifidobacterium longum,TFF3,TFF3,seq.4721.54,-0.12811,0.0163,Campylobacter_D jejuni
+Bifidobacterium infantis,TFF3,TFF3,seq.4721.54,-0.12523,0.02045,Campylobacter_D jejuni
+Prevotella copri,TFF3,TFF3,seq.4721.54,-0.04473,0.6242,Campylobacter_D jejuni
+Ligilactobacillus ruminis,TFF3,TFF3,seq.4721.54,0.04363,0.6367,Campylobacter_D jejuni
+Ligilactobacillus salivarius,IGFBP-2,IGFBP2,seq.22985.160,0.16048,0.0007703,Campylobacter_D jejuni
+Limosilactobacillus fermentum,IGFBP-2,IGFBP2,seq.22985.160,0.1308,0.01324,Campylobacter_D jejuni
+Campylobacter_D jejuni,IGFBP-2,IGFBP2,seq.22985.160,0.13457,0.009842,Campylobacter_D jejuni
+Lactobacillus paragasseri,IGFBP-2,IGFBP2,seq.22985.160,0.10939,0.05838,Campylobacter_D jejuni
+Klebsiella pneumoniae,IGFBP-2,IGFBP2,seq.22985.160,0.12297,0.024,Campylobacter_D jejuni
+Faecalibacterium longum,IGFBP-2,IGFBP2,seq.22985.160,-0.07565,0.287,Campylobacter_D jejuni
+Bifidobacterium longum,IGFBP-2,IGFBP2,seq.22985.160,-0.10515,0.07543,Campylobacter_D jejuni
+Bifidobacterium infantis,IGFBP-2,IGFBP2,seq.22985.160,-0.08043,0.242,Campylobacter_D jejuni
+Prevotella copri,IGFBP-2,IGFBP2,seq.22985.160,-0.03949,0.6836,Campylobacter_D jejuni
+Ligilactobacillus ruminis,IGFBP-2,IGFBP2,seq.22985.160,0.00532,0.9727,Campylobacter_D jejuni
+Ligilactobacillus salivarius,HNP-3,DEFA3,seq.20539.4,0.16175,0.0006681,Campylobacter_D jejuni
+Limosilactobacillus fermentum,HNP-3,DEFA3,seq.20539.4,0.11054,0.05462,Campylobacter_D jejuni
+Campylobacter_D jejuni,HNP-3,DEFA3,seq.20539.4,0.1342,0.01016,Campylobacter_D jejuni
+Lactobacillus paragasseri,HNP-3,DEFA3,seq.20539.4,0.08813,0.1782,Campylobacter_D jejuni
+Klebsiella pneumoniae,HNP-3,DEFA3,seq.20539.4,0.19579,6.037e-06,Campylobacter_D jejuni
+Faecalibacterium longum,HNP-3,DEFA3,seq.20539.4,-0.11247,0.04827,Campylobacter_D jejuni
+Bifidobacterium longum,HNP-3,DEFA3,seq.20539.4,-0.11448,0.0422,Campylobacter_D jejuni
+Bifidobacterium infantis,HNP-3,DEFA3,seq.20539.4,-0.0864,0.1917,Campylobacter_D jejuni
+Prevotella copri,HNP-3,DEFA3,seq.20539.4,-0.07113,0.332,Campylobacter_D jejuni
+Ligilactobacillus ruminis,HNP-3,DEFA3,seq.20539.4,-0.01987,0.8718,Campylobacter_D jejuni
+Ligilactobacillus salivarius,MPIF-1,CCL23,seq.2913.1,0.1244,0.02173,Campylobacter_D jejuni
+Limosilactobacillus fermentum,MPIF-1,CCL23,seq.2913.1,0.09511,0.1277,Campylobacter_D jejuni
+Campylobacter_D jejuni,MPIF-1,CCL23,seq.2913.1,0.13166,0.01241,Campylobacter_D jejuni
+Lactobacillus paragasseri,MPIF-1,CCL23,seq.2913.1,0.05002,0.5659,Campylobacter_D jejuni
+Klebsiella pneumoniae,MPIF-1,CCL23,seq.2913.1,0.0966,0.1187,Campylobacter_D jejuni
+Faecalibacterium longum,MPIF-1,CCL23,seq.2913.1,-0.08082,0.2387,Campylobacter_D jejuni
+Bifidobacterium longum,MPIF-1,CCL23,seq.2913.1,-0.08003,0.2458,Campylobacter_D jejuni
+Bifidobacterium infantis,MPIF-1,CCL23,seq.2913.1,-0.04561,0.6144,Campylobacter_D jejuni
+Prevotella copri,MPIF-1,CCL23,seq.2913.1,-0.06148,0.4366,Campylobacter_D jejuni
+Ligilactobacillus ruminis,MPIF-1,CCL23,seq.2913.1,-0.06653,0.3809,Campylobacter_D jejuni

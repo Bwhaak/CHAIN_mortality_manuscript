@@ -1,0 +1,14 @@
+panel,measure,n
+A,Admission stool metagenomes,1585
+A,Deaths by day 30,164
+A,Deaths by day 180,264
+A,Lost to follow-up,39
+A,Valid species profiles after breadth filtering,1573
+A,Admission plasma profiles,957
+A,Plasma analytes,6595
+A,Paired profiles,949
+A,Deaths by day 180 among paired children,239
+A,Known species,3586
+A,Novel species,116
+A,Species in reference catalogue,3702
+C-H,Samples displayed in each TaxUMAP panel,1533

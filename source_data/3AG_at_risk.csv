@@ -1,0 +1,15 @@
+panel,species,group,day_0,day_30,day_60,day_90,day_120,day_150,day_180
+A,Ligilactobacillus salivarius,non-carrier,1399,1263,1233,1211,1190,1174,1033
+A,Ligilactobacillus salivarius,carrier,174,129,119,115,112,110,92
+B,Limosilactobacillus fermentum,non-carrier,1333,1197,1165,1146,1128,1113,968
+B,Limosilactobacillus fermentum,carrier,240,195,187,180,174,171,157
+C,Ligilactobacillus ruminis,non-carrier,1251,1098,1066,1048,1028,1013,901
+C,Ligilactobacillus ruminis,carrier,322,294,286,278,274,271,224
+D,Campylobacter jejuni,non-carrier,1413,1264,1227,1206,1185,1170,1023
+D,Campylobacter jejuni,carrier,160,128,125,120,117,114,102
+E,Klebsiella pneumoniae,non-carrier,815,731,713,699,686,680,590
+E,Klebsiella pneumoniae,carrier,758,661,639,627,616,604,535
+F,Faecalibacterium longum,non-carrier,973,830,802,789,772,759,669
+F,Faecalibacterium longum,carrier,600,562,550,537,530,525,456
+G,Prevotella copri,non-carrier,1224,1062,1027,1008,988,973,861
+G,Prevotella copri,carrier,349,330,325,318,314,311,264

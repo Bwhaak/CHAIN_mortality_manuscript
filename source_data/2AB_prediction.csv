@@ -1,0 +1,13 @@
+horizon,validation,model,n,deaths,auc,lower95,upper95
+30,LOSO,Clinical,1565,164,0.729,0.676,0.78
+30,LOSO,Microbiome + clinical,1565,164,0.777,0.721,0.828
+30,LOSO,Microbiome only,1565,164,0.722,0.667,0.776
+30,internal,Clinical,1565,164,0.758,0.703,0.813
+30,internal,Microbiome + clinical,1565,164,0.793,0.734,0.849
+30,internal,Microbiome only,1565,164,0.754,0.698,0.808
+180,LOSO,Clinical,1546,264,0.737,0.69,0.782
+180,LOSO,Microbiome + clinical,1546,264,0.778,0.731,0.819
+180,LOSO,Microbiome only,1546,264,0.699,0.65,0.738
+180,internal,Clinical,1546,264,0.776,0.733,0.821
+180,internal,Microbiome + clinical,1546,264,0.8,0.757,0.845
+180,internal,Microbiome only,1546,264,0.728,0.682,0.772

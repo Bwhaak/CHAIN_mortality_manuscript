@@ -1,0 +1,169 @@
+programme,horizon,species,state,time,n_risk,cum_events,surv
+High-risk host response,180,L. salivarius,neither,0,441,0,1
+High-risk host response,180,L. salivarius,neither,30,407,31,0.929342521425368
+High-risk host response,180,L. salivarius,neither,60,397,40,0.908746281761347
+High-risk host response,180,L. salivarius,neither,90,385,49,0.88802288195216
+High-risk host response,180,L. salivarius,neither,120,375,58,0.867245599515226
+High-risk host response,180,L. salivarius,neither,150,372,61,0.860307634719104
+High-risk host response,180,L. salivarius,neither,180,309,69,0.841260033937314
+High-risk host response,180,L. salivarius,carriage only,0,34,0,1
+High-risk host response,180,L. salivarius,carriage only,30,31,3,0.911764705882353
+High-risk host response,180,L. salivarius,carriage only,60,30,4,0.882352941176471
+High-risk host response,180,L. salivarius,carriage only,90,28,6,0.823529411764706
+High-risk host response,180,L. salivarius,carriage only,120,28,6,0.823529411764706
+High-risk host response,180,L. salivarius,carriage only,150,27,6,0.823529411764706
+High-risk host response,180,L. salivarius,carriage only,180,22,6,0.823529411764706
+High-risk host response,180,L. salivarius,host state only,0,392,0,1
+High-risk host response,180,L. salivarius,host state only,30,309,81,0.792338610323837
+High-risk host response,180,L. salivarius,host state only,60,294,94,0.75888702646733
+High-risk host response,180,L. salivarius,host state only,90,285,101,0.740738570506219
+High-risk host response,180,L. salivarius,host state only,120,281,105,0.730342239692096
+High-risk host response,180,L. salivarius,host state only,150,273,111,0.714710346597481
+High-risk host response,180,L. salivarius,host state only,180,230,118,0.696108780468083
+High-risk host response,180,L. salivarius,both,0,82,0,1
+High-risk host response,180,L. salivarius,both,30,47,34,0.583985273815002
+High-risk host response,180,L. salivarius,both,60,40,41,0.497008743672342
+High-risk host response,180,L. salivarius,both,90,38,43,0.472158306488725
+High-risk host response,180,L. salivarius,both,120,35,46,0.4348826507133
+High-risk host response,180,L. salivarius,both,150,35,46,0.4348826507133
+High-risk host response,180,L. salivarius,both,180,27,46,0.4348826507133
+High-risk host response,180,L. fermentum,neither,0,409,0,1
+High-risk host response,180,L. fermentum,neither,30,379,28,0.93132462861527
+High-risk host response,180,L. fermentum,neither,60,370,37,0.909182388369838
+High-risk host response,180,L. fermentum,neither,90,359,45,0.889397079218654
+High-risk host response,180,L. fermentum,neither,120,350,53,0.869563569396245
+High-risk host response,180,L. fermentum,neither,150,346,56,0.86208881092006
+High-risk host response,180,L. fermentum,neither,180,282,64,0.841537207307336
+High-risk host response,180,L. fermentum,carriage only,0,66,0,1
+High-risk host response,180,L. fermentum,carriage only,30,59,6,0.907692307692308
+High-risk host response,180,L. fermentum,carriage only,60,57,7,0.892307692307692
+High-risk host response,180,L. fermentum,carriage only,90,54,10,0.845344129554656
+High-risk host response,180,L. fermentum,carriage only,120,53,11,0.829689608636977
+High-risk host response,180,L. fermentum,carriage only,150,53,11,0.829689608636977
+High-risk host response,180,L. fermentum,carriage only,180,49,11,0.829689608636977
+High-risk host response,180,L. fermentum,host state only,0,380,0,1
+High-risk host response,180,L. fermentum,host state only,30,297,80,0.788264079299923
+High-risk host response,180,L. fermentum,host state only,60,280,95,0.748299377560451
+High-risk host response,180,L. fermentum,host state only,90,272,102,0.729582103752293
+High-risk host response,180,L. fermentum,host state only,120,269,105,0.721535242313848
+High-risk host response,180,L. fermentum,host state only,150,261,111,0.705401184291905
+High-risk host response,180,L. fermentum,host state only,180,218,116,0.691729623043585
+High-risk host response,180,L. fermentum,both,0,94,0,1
+High-risk host response,180,L. fermentum,both,30,59,35,0.627659574468085
+High-risk host response,180,L. fermentum,both,60,54,40,0.574468085106383
+High-risk host response,180,L. fermentum,both,90,51,42,0.552790044158972
+High-risk host response,180,L. fermentum,both,120,47,46,0.509433962264151
+High-risk host response,180,L. fermentum,both,150,47,46,0.509433962264151
+High-risk host response,180,L. fermentum,both,180,39,48,0.487032962935342
+High-risk host response,180,C. jejuni,neither,0,439,0,1
+High-risk host response,180,C. jejuni,neither,30,406,31,0.929176270069237
+High-risk host response,180,C. jejuni,neither,60,395,41,0.906244152801642
+High-risk host response,180,C. jejuni,neither,90,383,51,0.883225155653535
+High-risk host response,180,C. jejuni,neither,120,373,60,0.862452118029246
+High-risk host response,180,C. jejuni,neither,150,369,63,0.855496859012881
+High-risk host response,180,C. jejuni,neither,180,303,71,0.836410443750388
+High-risk host response,180,C. jejuni,carriage only,0,36,0,1
+High-risk host response,180,C. jejuni,carriage only,30,32,3,0.914285714285714
+High-risk host response,180,C. jejuni,carriage only,60,32,3,0.914285714285714
+High-risk host response,180,C. jejuni,carriage only,90,30,4,0.884792626728111
+High-risk host response,180,C. jejuni,carriage only,120,30,4,0.884792626728111
+High-risk host response,180,C. jejuni,carriage only,150,30,4,0.884792626728111
+High-risk host response,180,C. jejuni,carriage only,180,28,4,0.884792626728111
+High-risk host response,180,C. jejuni,host state only,0,404,0,1
+High-risk host response,180,C. jejuni,host state only,30,310,92,0.771253456700111
+High-risk host response,180,C. jejuni,host state only,60,289,111,0.723812950588963
+High-risk host response,180,C. jejuni,host state only,90,281,117,0.708715752709089
+High-risk host response,180,C. jejuni,host state only,120,276,122,0.696105152127077
+High-risk host response,180,C. jejuni,host state only,150,268,128,0.680935477287763
+High-risk host response,180,C. jejuni,host state only,180,220,135,0.662885639878031
+High-risk host response,180,C. jejuni,both,0,70,0,1
+High-risk host response,180,C. jejuni,both,30,46,23,0.669541778975741
+High-risk host response,180,C. jejuni,both,60,45,24,0.654986522911051
+High-risk host response,180,C. jejuni,both,90,42,27,0.611320754716981
+High-risk host response,180,C. jejuni,both,120,40,29,0.582210242587601
+High-risk host response,180,C. jejuni,both,150,40,29,0.582210242587601
+High-risk host response,180,C. jejuni,both,180,37,29,0.582210242587601
+High-risk host response,180,K. pneumoniae,neither,0,288,0,1
+High-risk host response,180,K. pneumoniae,neither,30,265,20,0.930084040765102
+High-risk host response,180,K. pneumoniae,neither,60,257,27,0.905434476109289
+High-risk host response,180,K. pneumoniae,neither,90,247,35,0.877097206489806
+High-risk host response,180,K. pneumoniae,neither,120,241,40,0.859327528752677
+High-risk host response,180,K. pneumoniae,neither,150,240,41,0.855761854359512
+High-risk host response,180,K. pneumoniae,neither,180,199,44,0.844686086900549
+High-risk host response,180,K. pneumoniae,carriage only,0,187,0,1
+High-risk host response,180,K. pneumoniae,carriage only,30,173,14,0.925133689839572
+High-risk host response,180,K. pneumoniae,carriage only,60,170,17,0.909090909090909
+High-risk host response,180,K. pneumoniae,carriage only,90,166,20,0.892953200645508
+High-risk host response,180,K. pneumoniae,carriage only,120,162,24,0.87143625605164
+High-risk host response,180,K. pneumoniae,carriage only,150,159,26,0.860610960945409
+High-risk host response,180,K. pneumoniae,carriage only,180,132,31,0.83293432734928
+High-risk host response,180,K. pneumoniae,host state only,0,190,0,1
+High-risk host response,180,K. pneumoniae,host state only,30,143,46,0.756836318347458
+High-risk host response,180,K. pneumoniae,host state only,60,137,50,0.735516985436262
+High-risk host response,180,K. pneumoniae,host state only,90,134,53,0.719410774076344
+High-risk host response,180,K. pneumoniae,host state only,120,129,58,0.69256708847648
+High-risk host response,180,K. pneumoniae,host state only,150,126,59,0.687198351356507
+High-risk host response,180,K. pneumoniae,host state only,180,107,62,0.670480219421625
+High-risk host response,180,K. pneumoniae,both,0,284,0,1
+High-risk host response,180,K. pneumoniae,both,30,213,69,0.75583763236492
+High-risk host response,180,K. pneumoniae,both,60,197,85,0.699061096600419
+High-risk host response,180,K. pneumoniae,both,90,189,91,0.677642495332399
+High-risk host response,180,K. pneumoniae,both,120,187,93,0.670471675275971
+High-risk host response,180,K. pneumoniae,both,150,182,98,0.652544625134902
+High-risk host response,180,K. pneumoniae,both,180,150,102,0.638062642085327
+High-risk host response,180,P. copri,neither,0,379,0,1
+High-risk host response,180,P. copri,neither,30,345,31,0.917726702127181
+High-risk host response,180,P. copri,neither,60,334,40,0.893738645121509
+High-risk host response,180,P. copri,neither,90,324,49,0.869631318046045
+High-risk host response,180,P. copri,neither,120,317,55,0.853510206495905
+High-risk host response,180,P. copri,neither,150,314,57,0.848108243163653
+High-risk host response,180,P. copri,neither,180,266,62,0.8343822167429
+High-risk host response,180,P. copri,carriage only,0,96,0,1
+High-risk host response,180,P. copri,carriage only,30,93,3,0.96875
+High-risk host response,180,P. copri,carriage only,60,93,4,0.958333333333333
+High-risk host response,180,P. copri,carriage only,90,89,6,0.937271062271062
+High-risk host response,180,P. copri,carriage only,120,86,9,0.905677655677656
+High-risk host response,180,P. copri,carriage only,150,85,10,0.89514652014652
+High-risk host response,180,P. copri,carriage only,180,65,13,0.861803228120029
+High-risk host response,180,P. copri,host state only,0,366,0,1
+High-risk host response,180,P. copri,host state only,30,261,102,0.720068574132847
+High-risk host response,180,P. copri,host state only,60,244,118,0.675904009373554
+High-risk host response,180,P. copri,host state only,90,236,125,0.656501632401152
+High-risk host response,180,P. copri,host state only,120,229,132,0.637029126355355
+High-risk host response,180,P. copri,host state only,150,222,138,0.620338406887529
+High-risk host response,180,P. copri,host state only,180,184,144,0.603286251333823
+High-risk host response,180,P. copri,both,0,108,0,1
+High-risk host response,180,P. copri,both,30,95,13,0.878987898789879
+High-risk host response,180,P. copri,both,60,90,17,0.841584158415841
+High-risk host response,180,P. copri,both,90,87,19,0.822672154855935
+High-risk host response,180,P. copri,both,120,87,19,0.822672154855935
+High-risk host response,180,P. copri,both,150,86,19,0.822672154855935
+High-risk host response,180,P. copri,both,180,73,20,0.812993658916453
+High-risk host response,180,F. longum,neither,0,305,0,1
+High-risk host response,180,F. longum,neither,30,272,31,0.897780164697458
+High-risk host response,180,F. longum,neither,60,264,38,0.874650711095677
+High-risk host response,180,F. longum,neither,90,256,45,0.851433532248176
+High-risk host response,180,F. longum,neither,120,252,48,0.84144264964398
+High-risk host response,180,F. longum,neither,150,249,50,0.834737927336059
+High-risk host response,180,F. longum,neither,180,212,55,0.817622621698275
+High-risk host response,180,F. longum,carriage only,0,170,0,1
+High-risk host response,180,F. longum,carriage only,30,166,3,0.982317717506164
+High-risk host response,180,F. longum,carriage only,60,163,6,0.964492822103283
+High-risk host response,180,F. longum,carriage only,90,157,10,0.940530267516866
+High-risk host response,180,F. longum,carriage only,120,151,16,0.904586435637241
+High-risk host response,180,F. longum,carriage only,150,150,17,0.898595796990636
+High-risk host response,180,F. longum,carriage only,180,119,20,0.87995564934269
+High-risk host response,180,F. longum,host state only,0,297,0,1
+High-risk host response,180,F. longum,host state only,30,205,89,0.698655226625918
+High-risk host response,180,F. longum,host state only,60,191,102,0.654332510648151
+High-risk host response,180,F. longum,host state only,90,187,106,0.640629211995834
+High-risk host response,180,F. longum,host state only,120,180,113,0.616648439354278
+High-risk host response,180,F. longum,host state only,150,175,117,0.602945140701961
+High-risk host response,180,F. longum,host state only,180,144,122,0.585349799900143
+High-risk host response,180,F. longum,both,0,177,0,1
+High-risk host response,180,F. longum,both,30,151,26,0.85268884703913
+High-risk host response,180,F. longum,both,60,143,33,0.81289670084397
+High-risk host response,180,F. longum,both,90,136,38,0.784231791993402
+High-risk host response,180,F. longum,both,120,136,38,0.784231791993402
+High-risk host response,180,F. longum,both,150,133,40,0.772613543223129
+High-risk host response,180,F. longum,both,180,113,42,0.760862253317462
