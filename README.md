@@ -1,10 +1,28 @@
-# CHAIN mortality study · Figures 1–5
+# Gut lactobacilli and host-response states stratify mortality risk in acutely ill children
 
-This review copy follows the revised Cell manuscript. It contains the main statistical analyses, plotting code and aggregate results. Start with `source_data/` to inspect the numbers. All scripts run from this directory.
+We analysed stool samples collected at hospital admission from children enrolled in the Childhood Acute Illness and Nutrition (CHAIN) study at nine sites in sub-Saharan Africa and South Asia. We examined which gut bacterial species were associated with 180-day mortality. In the subgroup with paired stool and plasma samples, we also examined whether these associations differed according to the host response to acute illness.
 
-## Check the reported results
+The scripts and [source data](source_data/) are organised by figure.
 
-Run the first command with Python 3.10 or newer. It reads only the 18 CSV files in this package. The next two commands also need NumPy, pandas and Matplotlib 3.6 or newer.
+| Figure | Analyses |
+| --- | --- |
+| [Figure 1](figure_1/) | Study population and gut microbiota composition at admission (TaxUMAP) |
+| [Figure 2](figure_2/) | Prediction of 30- and 180-day mortality using clinical and microbiota data, and weighted Cox models for the 105 core species |
+| [Figure 3](figure_3/) | Kaplan–Meier curves by species carriage and logistic regression of 180-day mortality on species abundance |
+| [Figure 4](figure_4/) | Integration of gut metagenomic and plasma proteomic profiles using sparse partial least squares regression |
+| [Figure 5](figure_5/) | Mortality in carriers and non-carriers of six bacterial species according to the host-response scores derived from Figure 4C |
+
+For Figure 2, we fitted elastic-net models using clinical characteristics, microbial species abundances or both. We assessed model performance using repeated tenfold cross-validation and by leaving out one study site at a time.
+
+In Figures 3 and 5, we defined carriage as a relative abundance of at least 0.1% in stool at admission. The Kaplan–Meier curves are unweighted. Children who were lost to follow-up contributed to the survival analyses up to their last contact. For the logistic regression analyses in Figure 3H, we included only children whose vital status at day 180 was known.
+
+For the Cox models in Figures 4 and 5, we used [two-stage sampling weights](source_data/weights.csv) to account for the selection of children for metagenomic sequencing and subsequently for plasma proteomics.
+
+## Source data
+
+The repository includes summary data from the main figures and Tables S1, S5, S7 and S10. For Figure 2D–F, we provide the [species shown in each panel](source_data/2DEF_displayed.csv) and [selected estimates reported in the text](source_data/2DEF_cox_checks.csv). Running [`cox.R`](figure_2/cox.R) generates the full results for all 105 species.
+
+The following commands use only the summary data. They check the reported results for internal consistency, compare the curves in Figure 3H with the fitted logistic models and plot Figure 4 from Table S7. The layout of Figure 4 differs slightly from that in the manuscript.
 
 ```bash
 python3 check_results.py
@@ -12,36 +30,22 @@ python3 figure_3/plot.py --work source_data --check-h
 python3 figure_4/plot.py ../CHAIN_preview
 ```
 
-The checks cover cohort and sampling totals, AUC intervals, displayed species, fitted probabilities, multiple-testing corrections, protein groups and survival counts. The Figure 4 command makes a compact redraw from Table S7. It uses the submitted values, including the reference groups. Labels and layout differ from the typeset figure.
+Use Python 3.10 or later. The plotting scripts also require NumPy, pandas and Matplotlib 3.6 or later.
 
-## What each folder contains
+## Running the analyses
 
-| Figure | Main analysis | Included numerical evidence |
-|---|---|---|
-| 1 | Cohort and site checks, TaxUMAP overlays for C–H | Study flow and site totals from Figure 1 and Table S1. Each projection shows 1,533 samples. A and B are supplied as counts, without the schematic or map artwork. |
-| 2 | Weighted elastic net for clinical, microbiome and combined models, out-of-fold risk and weighted Cox models | AUCs and 95% CIs from Table S5 for repeated cross-validation and leave-one-site-out validation. The rounded risk scale, all 65 labels across D–F and selected estimates are from Figure 2 and the Results. Blank cells in the selected estimates mean the value was not reported there. A controlled run writes all 315 Cox rows. |
-| 3 | Unweighted Kaplan–Meier curves and log-rank tests for seven species, followed by adjusted logistic models | Risk counts and displayed log-rank P values from A–G. The seven model summaries and 501-point grid for H come from the revised Figure 3H export. |
-| 4 | Paired sparse partial least squares, Cox models, protein-group scores and adjusted correlations | Tables S7A, B, D, E and G. Includes 105 taxa, 6,595 analytes, 69 measured group members, nine group summaries and the 10 × 22 matrix. |
-| 5 | Carrier comparisons for six species and two host-response states, plus four-group survival curves | Tables S10A and B. Thirty rows supply the models used in A and the annotations in B. The 168 risk-table rows give 30-day intervals. Full event-time curves require controlled inputs. |
+Access to individual participant data requires approval from the Data Governance Committee. Details of the application procedure are provided in the manuscript under *Data and code availability*.
 
-`weights.csv` records first-stage weights for the 3,101-child sampling frame, counts of eligible and paired profiles and two-stage checks from Table S7J. The paired weights divide the first-stage weight by the proportion with paired samples within each admission group and outcome stratum, separately at 30 and 180 days.
+| File | Contents |
+| --- | --- |
+| `final_species_CHAIN_mortality_data_v3.RData` | Clinical data and species abundance profiles (`samp`, `reads_b20`, `physeq_b20` and `otu_clr_0_breadth`). |
+| `taxumap.RData` | Saved TaxUMAP projection for Figures 1 and 2C, read with `readRDS()`. To repeat the joins and diversity calculations from `taxumap_relab_plot_data.csv`, run `figure_1/prepare.R` with `--from-coordinates`. This also requires `samp_imputed` and `physeq_b0` in the study file. |
+| `prepared.rds` | Paired data for Figures 4 and 5, including clinical covariates (`cov`), centred log-ratio (CLR)-transformed species abundances (`Xb`), log₂ plasma protein levels (`Y`) and relative abundances (`otu_rel`). |
+| `chain_data.csv` | Enrolment data, required only to derive the sampling weights with `Rscript --vanilla R/derive_weights.R`. |
 
-## Controlled inputs
+The analyses require R 4.1 or later with broom, caret, digest, dplyr, glmnet, microbiome, mixOmics, phyloseq, pROC, purrr, readr, rlang, survival and tibble. Deriving the sampling weights also requires data.table.
 
-Use approved study files under the access arrangements in the manuscript. Keep the input and output directories separate and outside this project. Outputs can contain identifiers, individual predictions, coordinates and event times.
-
-| File in CHAIN_INPUTS | Used for |
-|---|---|
-| `final_species_CHAIN_mortality_data_v3.RData` | All figures. Must contain the original `samp`, `reads_b20`, `physeq_b20` and `otu_clr_0_breadth` objects. |
-| `taxumap.RData` | Figures 1 and 2C. The saved projection is a single object read with `readRDS()`. Alternatively, pass `--from-coordinates` to Figure 1 with `taxumap_relab_plot_data.csv`, `samp_imputed` and `physeq_b0`. Both routes start with fitted coordinates. |
-| `prepared.rds` | Figures 4 and 5. Final paired set of 949 children, with aligned covariates in `cov`, CLR in `Xb`, log2 protein values in `Y` and taxa-by-child abundances in `otu_rel`. The scripts check dimensions, child order, events and weight strata. |
-| `chain_data.csv` | Optional enrolment-frame audit only, via `Rscript --vanilla R/derive_weights.R`. |
-
-The release starts with the processed study objects. It excludes sequencing workflows, construction of the original TaxUMAP embedding and participant-specific linkage and corrections. No participant-level data are included.
-
-## Run in figure order
-
-Use R 4.1 or newer with broom, caret, digest, dplyr, glmnet, microbiome, mixOmics, phyloseq, pROC, purrr, readr, rlang, survival and tibble. The optional weight audit also uses data.table. Use the study software versions where available. The historical environment is not pinned.
+Run the scripts from the root of the repository in the order below. Set `CHAIN_INPUTS` and `CHAIN_OUTPUTS` to separate directories outside the repository. The output files may contain participant identifiers, predicted risks and follow-up times.
 
 ```bash
 set -eu
@@ -68,13 +72,4 @@ python3 figure_5/plot.py "$CHAIN_OUTPUTS/figure_5"
 python3 check_results.py --outputs "$CHAIN_OUTPUTS"
 ```
 
-The final command compares a private run against the reference files. The Figure 4 plot uses the new estimates with `--rerun` and takes labels and the display order from the reference tables. Three species have catalogue aliases in S7A, so the check compares sorted model statistics for panel A. It uses assay IDs and labelled groups for B–D.
-
-## Analysis details that affect replication
-
-- **Figure 2.** The elastic net uses ten repeats of tenfold cross-validation with five inner folds and training-set selection of 500 features by variance. Clinical variables enter the combined model directly. Site is omitted during leave-one-site-out validation. Species-level Cox models use 1,573 valid profiles and 262 deaths, with robust standard errors and separate Benjamini–Hochberg correction for each adjustment set.
-- **Figure 3.** Carriage is defined at 0.1% relative abundance. Panels A–G include censored follow-up for 1,573 children. Panel H excludes 39 children with unknown day-180 status. Its models use 1,534 children, 262 deaths, log age and three HIV categories. The stored label `v19` identifies the revised fit. Each curve uses log10(relative abundance + 0.000001) at a common reference profile.
-- **Figure 4.** The paired analysis uses 949 children and 239 deaths by day 180. Both blocks are adjusted for site, assay plate, log age, sex and log depth. Held-out correlation selects the component. The sign is oriented after fitting. Group mortality models use mean standardised log2 protein levels. Correlations use the adjusted block. Panel D adjusts for all 105 × 6,595 tests before selecting the displayed partners.
-- **Figure 5.** Each composite averages three standardised group scores from Figure 4C. The adverse group is above its median and the protective-score subgroup is below its median. Panel A uses 180 days. Panel B uses unweighted survival curves and baseline-adjusted carrier comparisons at 30 and 180 days. P values are nominal.
-
-The scripts consolidate the archived analyses for the main figures. The aggregate checks passed. Plotting interfaces were tested with summary data and temporary examples. A complete R run against the controlled study objects remains outstanding.
+The final command compares the results with the corresponding values in `source_data/`. Testing of this release covered the summary data and plotting scripts. The full analysis was not rerun on individual participant data as part of this release.
